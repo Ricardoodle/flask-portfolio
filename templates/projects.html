@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <div class="w3-padding-64 w3-content" id="projects">
+        <h2 class="w3-text-light-grey">My Projects</h2>
+        <hr style="width:200px" class="w3-opacity">
+
+        <div class="w3-row-padding" style="margin:0 -16px">
+            
+            {% for project in projects %}
+                <div class="w3-half w3-margin-bottom">
+                    <div class="w3-container w3-dark-grey w3-padding-16">
+                        <h3>{{ project.title }}</h3>
+                        <p class="w3-opacity">{{ project.date }}</p>
+                        <p>{{ project.description }}</p>
+                    </div>
+                </div>
+            {% endfor %}
+
+        </div>
+    </div>
+{% endblock %}
